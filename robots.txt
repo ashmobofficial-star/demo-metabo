@@ -1,0 +1,27 @@
+# Metabo Drops
+User-agent: *
+Allow: /
+Disallow: /order
+Disallow: /404.html
+
+User-agent: Bingbot
+User-agent: msnbot
+User-agent: DuckDuckBot
+User-agent: Googlebot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Applebot
+Allow: /
+Disallow: /order
+
+# Training-only crawlers (change Allow to Disallow: / to opt out)
+User-agent: GPTBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /order
+
+Sitemap: https://metabo-drops-org.vercel.app/sitemap.xml
